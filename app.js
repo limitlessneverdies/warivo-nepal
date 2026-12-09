@@ -161,7 +161,14 @@
 
   /* ---------- Header, nav highlight, rail, mobile CTA ---------- */
   const hdr = $('#hdr'), mcta = $('#mcta');
-  const onScroll = () => { hdr.classList.toggle('solid', scrollY > 10); mcta.classList.toggle('on', scrollY > innerHeight*.8 && !drawer.classList.contains('open')); };
+  let lastY = scrollY;
+  const onScroll = () => {
+    hdr.classList.toggle('solid', scrollY > 10);
+    mcta.classList.toggle('on', scrollY > innerHeight*.8 && !drawer.classList.contains('open'));
+    /* Collapse header Book Now / Test Drive while scrolling up */
+    document.body.classList.toggle('up', scrollY > 10 && scrollY < lastY);
+    lastY = scrollY;
+  };
   addEventListener('scroll', onScroll, {passive:true});
   const hl = $('#hl');
   $$('#nav a').forEach(a => a.addEventListener('mouseenter', () => { hl.style.left = a.offsetLeft+'px'; hl.style.width = a.offsetWidth+'px'; hl.style.opacity = 1; }));

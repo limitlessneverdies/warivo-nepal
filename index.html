@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WARIVO Nepal | Electric Scooters</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hdr" id="hdr">
+  <a href="#top" class="logo">WARIVO<i>NEPAL</i></a>
+  <nav class="nav" id="nav">
+    <span class="hl" id="hl"></span>
+    <a href="#crx">CRX</a>
+    <a href="#aero">Aero</a>
+    <a href="#nova-s">Nova-S</a>
+    <a href="#about">About Warivo</a>
+  </nav>
+  <div class="hdr-r"><a href="#" data-book>Book Now</a><a href="#" data-book="test">Test Drive</a></div>
+</header>
+<div class="sbar" id="sbar"></div>
+
+<nav class="rail" id="rail" aria-label="Sections"></nav>
+
+<main id="top">
+
+  <!-- 2 · Banner carousel -->
+  <section class="panel hero" id="hero" data-rail="Home" aria-roledescription="carousel"></section>
+
+  <!-- 3 · Brand positioning -->
+  <section class="pos" id="about" data-rail="About">
+    <p class="kick rv">About Warivo</p>
+    <h2 class="rv">Leading Electric Scooter Brand in <span>Nepal</span></h2>
+    <p class="lead rv">High-speed and city scooters that charge from a home socket, cost a fraction of petrol to run, and come with a 3-year warranty.</p>
+    <div class="row rv">
+      <div><b data-count="100000" data-fmt="in">0</b><span>Riders on WARIVO</span></div>
+      <div><b data-count="120" data-suf=" km">0</b><span>Range per charge, up to</span></div>
+      <div><b data-count="10" data-suf="+">0</b><span>Models engineered</span></div>
+      <div><b data-count="3" data-suf=" yr">0</b><span>Warranty</span></div>
+    </div>
+    <p class="src rv">Rider and model figures are WARIVO group totals.</p>
+  </section>
+
+  <section class="panel" id="streets">
+    <div class="stage"></div>
+    <div class="photo" data-keys="street" data-alt="Scooters on a busy city street"></div>
+    <div class="top rv"><h2>Skip the petrol queue</h2><p class="sub">Charge at home overnight. Ride all day for a fraction of the cost.</p></div>
+    <div class="bottom rv"><div class="btns"><a href="#calc" class="btn btn-dark">See Your Savings</a><a href="#compare" class="btn btn-light">Compare Models</a></div></div>
+  </section>
+
+  <!-- 4 · Product sections (rendered from MODELS) -->
+  <div id="models"></div>
+
+  <!-- Compare -->
+  <section class="cmp" id="compare" data-rail="Compare">
+    <h2 class="rv">Compare models</h2>
+    <p class="lead rv">Official specifications, side by side.</p>
+    <div style="overflow-x:auto" class="rv"><table class="ctbl" id="ctbl"></table></div>
+  </section>
+
+  <!-- 5 · Quick actions -->
+  <section>
+    <div class="quick">
+      <a href="#" class="primary rv" data-book><div><h4>Book Now</h4><p>Reserve your WARIVO online</p></div><span class="ar">→</span></a>
+      <a href="#" class="rv" data-book="test"><div><h4>Test Drive</h4><p>Ride before you decide</p></div><span class="ar">→</span></a>
+      <a href="#" class="rv"><div><h4>Find Dealer</h4><p>Showrooms and service near you</p></div><span class="ar">→</span></a>
+      <a href="#" class="rv"><div><h4>Check Offers</h4><p>Prices, EMI and exchange</p></div><span class="ar">→</span></a>
+    </div>
+  </section>
+
+  <!-- 6 · Savings calculator -->
+  <section class="calc" id="calc" data-rail="Savings">
+    <div class="in">
+      <h2 class="rv">Electric vs Petrol</h2>
+      <p class="lead rv">Enter your numbers and see what you save by switching.</p>
+      <div class="cgrid">
+        <div class="card rv">
+          <div class="f"><div class="lab"><span>Daily distance</span><label><input type="number" id="d-n" value="35" inputmode="decimal">km</label></div><input type="range" id="d" min="5" max="150" step="1" value="35" aria-label="Daily distance"></div>
+          <div class="f"><div class="lab"><span>Petrol price</span><label>Rs<input type="number" id="pp-n" value="160" inputmode="decimal">/ L</label></div><input type="range" id="pp" min="100" max="250" step="1" value="160" aria-label="Petrol price"></div>
+          <div class="f"><div class="lab"><span>Petrol scooter mileage</span><label><input type="number" id="pm-n" value="45" inputmode="decimal">km/L</label></div><input type="range" id="pm" min="20" max="80" step="1" value="45" aria-label="Petrol mileage"></div>
+          <div class="f"><div class="lab"><span>WARIVO electricity use</span><label><input type="number" id="ec-n" value="3" step="0.1" inputmode="decimal">units / 100 km</label></div><input type="range" id="ec" min="1.5" max="6" step="0.1" value="3" aria-label="Electricity use"><p class="h">1 unit = 1 kWh</p></div>
+          <div class="f"><div class="lab"><span>Electricity tariff</span><label>Rs<input type="number" id="et-n" value="10" step="0.5" inputmode="decimal">/ unit</label></div><input type="range" id="et" min="4" max="20" step="0.5" value="10" aria-label="Electricity tariff"><p class="h">As per your NEA bill</p></div>
+        </div>
+        <div class="card res rv">
+          <div class="hd"><span id="save-lbl">Monthly savings</span><div class="seg" id="per"><button class="on" data-p="m">Monthly</button><button data-p="y">Yearly</button></div></div>
+          <div class="save"><small>Rs</small><span id="save">0</span></div>
+          <p class="save-note" id="note"></p>
+          <div class="bars">
+            <div class="br"><span class="l">Petrol scooter</span><div class="t"><div class="x p" id="bp"></div></div><span class="v" id="vp"></span></div>
+            <div class="br"><span class="l">WARIVO</span><div class="t"><div class="x e" id="be"></div></div><span class="v" id="ve"></span></div>
+          </div>
+          <table class="tbl">
+            <tr><th></th><th>Monthly</th><th>Yearly</th></tr>
+            <tr><td>Petrol expenses</td><td id="pm-m"></td><td id="pm-y"></td></tr>
+            <tr><td>WARIVO running cost</td><td id="em-m"></td><td id="em-y"></td></tr>
+            <tr class="s"><td>Your savings</td><td id="sv-m"></td><td id="sv-y"></td></tr>
+          </table>
+          <p class="fine">Based on 30 riding days a month and 365 a year. Energy and fuel costs only.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 · Smart Helmet -->
+  <section class="panel" id="helmet" data-rail="Helmet">
+    <div class="stage"></div><div class="wm">HELMET</div>
+    <div class="photo" data-img="helmet"></div>
+    <div class="top rv"><h2>Smart Helmet</h2><p class="sub">Designed to ride with your WARIVO</p></div>
+    <div class="bottom rv"><div class="btns"><a href="#" class="btn btn-dark">Explore Helmet</a><a href="#" class="btn btn-light" data-book>Add to Booking</a></div></div>
+  </section>
+
+  <!-- 8 · FAQ -->
+  <section class="faq" id="faq" data-rail="FAQ">
+    <h2 class="rv">Frequently Asked Questions</h2>
+    <div id="faq-list" class="rv"></div>
+  </section>
+</main>
+
+<!-- 9 · Footer -->
+<footer class="ftr">
+  <nav><a>WARIVO Nepal © 2026</a><a href="#">Privacy &amp; Legal</a><a href="#">Find Dealer</a><a href="#">Contact</a><a href="#">Careers</a><a href="#">News</a><a href="https://www.instagram.com/warivoelectric" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@warivomotor" target="_blank" rel="noopener">YouTube</a></nav>
+  <p style="color:var(--soft);font-size:11px">Sample photography from Pexels for layout preview only. Replace with official WARIVO product photos before launch.</p>
+</footer>
+
+<div class="mcta" id="mcta"><a href="#" class="btn btn-dark" data-book>Book Now</a><a href="#" class="btn btn-light" data-book="test">Test Drive</a></div>
+
+<!-- Booking drawer -->
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="scrim" data-close></div>
+  <div class="pnl" role="dialog" aria-modal="true" aria-labelledby="bk-t">
+    <button class="x" data-close aria-label="Close">×</button>
+    <form id="bk" novalidate>
+      <h3 id="bk-t">Book your WARIVO</h3>
+      <p class="s">Choose your scooter. A WARIVO dealer will call to confirm.</p>
+      <p class="lbl">Model</p>
+      <div class="mdl" id="mdl"></div>
+      <p class="lbl">Colour</p>
+      <div class="swatch" id="bk-sw"><div class="row"></div><div class="name"></div></div>
+      <label class="in-f"><span>Full name</span><input name="name" required autocomplete="name"></label>
+      <label class="in-f"><span>Mobile number</span><input name="tel" required type="tel" inputmode="numeric" pattern="9[678][0-9]{8}" placeholder="98XXXXXXXX" autocomplete="tel"></label>
+      <label class="in-f"><span>City</span><select name="city"><option>Kathmandu</option><option>Lalitpur</option><option>Bhaktapur</option><option>Pokhara</option><option>Biratnagar</option><option>Butwal</option><option>Bharatpur</option><option>Dharan</option><option>Birgunj</option><option>Other</option></select></label>
+      <button class="btn btn-dark">Submit request</button>
+    </form>
+    <div class="ok-msg" id="ok"><div class="tick">✓</div><h3 style="padding:0">Request received</h3><div class="summary" id="sum"></div><p class="s">We'll call you shortly to confirm.</p><button class="btn btn-light" data-close style="width:100%;min-width:0">Done</button></div>
+  </div>
+</div>
+
+<script>
+/* Final photo files go in /images and are named here. Photos dropped onto the page in the browser are kept locally and override these. */
+const IMAGES = {
+  'hero-crx':   'https://images.pexels.com/photos/35676002/pexels-photo-35676002.jpeg?cs=srgb&dl=pexels-wendywei-35676002.jpg&fm=jpg',
+  'hero-aero':  'https://images.pexels.com/photos/23384677/pexels-photo-23384677.jpeg?cs=srgb&dl=pexels-tejas-bhoir-1101083339-23384677.jpg&fm=jpg',
+  'hero-nova-s':'https://images.pexels.com/photos/41157627/pexels-photo-41157627.jpeg?cs=srgb&dl=pexels-ceylonframes-41157627.jpg&fm=jpg',
+  'battery':    'https://images.pexels.com/photos/9660937/pexels-photo-9660937.jpeg?cs=srgb&dl=pexels-theshuttervision-9660937.jpg&fm=jpg',
+  'crx':        'https://images.pexels.com/photos/39296392/pexels-photo-39296392.jpeg?cs=srgb&dl=pexels-schafli-shots-2161107819-39296392.jpg&fm=jpg',
+  'aero':       'https://images.pexels.com/photos/16730422/pexels-photo-16730422.jpeg?cs=srgb&dl=pexels-berra-346899315-16730422.jpg&fm=jpg',
+  'nova-s':     'https://images.pexels.com/photos/13123835/pexels-photo-13123835.jpeg?cs=srgb&dl=pexels-emrah-yazicioglu-275583761-13123835.jpg&fm=jpg',
+  'helmet':     'https://images.pexels.com/photos/38484303/pexels-photo-38484303.jpeg?cs=srgb&dl=pexels-aysegul-aytoren-46790226-38484303.jpg&fm=jpg',
+  'street':     'https://images.pexels.com/photos/35045989/pexels-photo-35045989.jpeg?cs=srgb&dl=pexels-monurblc-35045989.jpg&fm=jpg'
+};
+</script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -4,7 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WARIVO Nepal | Electric Scooters</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=5">
+<style>
+/* Header Book Now / Test Drive: collapse on scroll up */
+#hdr .hdr-r{display:flex;align-items:center;overflow:hidden;transition:max-width .5s cubic-bezier(.2,.7,.2,1),opacity .35s ease;max-width:320px}
+#hdr .hdr-r a{animation:none;white-space:nowrap;transition:transform .5s cubic-bezier(.2,.7,.2,1),opacity .3s ease,background .25s}
+body.up #hdr .hdr-r{max-width:0;opacity:0;pointer-events:none}
+body.up #hdr .hdr-r a{transform:translateY(-12px);opacity:0}
+</style>
 </head>
 <body>
 
@@ -160,6 +167,6 @@ const IMAGES = {
   'street':     'https://images.pexels.com/photos/35045989/pexels-photo-35045989.jpeg?cs=srgb&dl=pexels-monurblc-35045989.jpg&fm=jpg'
 };
 </script>
-<script src="app.js"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>
